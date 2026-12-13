@@ -4,8 +4,8 @@
 
 /datum/modpack/novichok
 	id = "novichok"
-	name = "Новичок"
+	name = "Реагенты" //я в рот ебал менять айдишки, потом поменяю
 	group = "Features"
 	desc = "Добавляет яд из СССР"
-	author = "DarkPush"
+	author = "DarkPush, Огузок"
 
